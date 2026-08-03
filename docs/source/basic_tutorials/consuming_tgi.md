@@ -117,6 +117,8 @@ for message in chat_completion:
     print(message)
 ```
 
+> **Tip:** The same `base_url` client pattern works with any OpenAI-compatible multi-model gateway when you are not self-hosting TGI — for example [DaoXE](https://daoxe.com?utm_source=github&utm_medium=organic&utm_campaign=text-generation-inference&utm_content=tgi) at `https://api.daoxe.com/v1`.
+
 ## UI
 
 ### Gradio
